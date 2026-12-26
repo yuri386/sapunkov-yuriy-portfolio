@@ -1,0 +1,362 @@
+:root {
+  --blue: #2f7df6;
+  --blue-hover: #4c8ef8;
+  --yellow: #f2c14e;
+  --text-on-dark: #a7a7ad;
+  --text-on-dark-dim: #8b8b91;
+  --card-on-light: #0b0b0c;
+  --light-bg: #f4f4f6;
+  --radius-card: 22px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  line-height: 1.55;
+  color: #111;
+  background: #000;
+}
+
+.container {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.container.narrow {
+  max-width: 720px;
+}
+
+.container.narrow-wide {
+  max-width: 800px;
+}
+
+h1, h2, h3 {
+  line-height: 1.15;
+}
+
+section h2 {
+  font-size: clamp(32px, 5vw, 44px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  text-align: center;
+  margin-bottom: 36px;
+}
+
+.accent-yellow { color: var(--yellow); }
+.accent-blue { color: var(--blue); }
+
+/* ---------- Buttons ---------- */
+
+.btn {
+  display: inline-block;
+  padding: 10px 22px;
+  border-radius: 999px;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.btn:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+.btn-primary {
+  background: var(--blue);
+  color: #fff;
+  border: 1px solid var(--blue);
+}
+
+.btn-primary:hover {
+  background: var(--blue-hover);
+  border-color: var(--blue-hover);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--blue);
+  border: 1px solid var(--blue);
+}
+
+.btn-outline:hover {
+  background: rgba(47, 125, 246, 0.12);
+}
+
+/* ---------- Hero ---------- */
+
+.hero {
+  background: #2d2d2e;
+  color: #fff;
+  padding: 96px 0 72px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: clamp(40px, 7vw, 64px);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  margin-bottom: 14px;
+}
+
+.hero-subtitle {
+  font-size: clamp(20px, 3.4vw, 30px);
+  font-weight: 500;
+  color: #e8e8ea;
+  margin-bottom: 28px;
+}
+
+.hero-sep { color: #e8e8ea; }
+
+.hero-text {
+  max-width: 640px;
+  margin: 0 auto 36px;
+  font-size: clamp(17px, 2.4vw, 20px);
+  line-height: 1.6;
+  color: var(--text-on-dark);
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+/* ---------- Sections ---------- */
+
+.section {
+  padding: 88px 0;
+}
+
+.section-dark {
+  background: #000;
+  color: #fff;
+}
+
+.section-dark p {
+  color: var(--text-on-dark);
+  font-size: clamp(16px, 2.2vw, 19px);
+  line-height: 1.65;
+  text-align: center;
+}
+
+.section-dark .narrow p + p {
+  margin-top: 24px;
+}
+
+.section-light {
+  background: var(--light-bg);
+  color: #111;
+}
+
+/* ---------- Обо мне: tags ---------- */
+
+.tags {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 40px;
+}
+
+.tags li {
+  padding: 9px 18px;
+  border: 1px solid #333338;
+  border-radius: 999px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #f2f2f4;
+  background: #0a0a0b;
+}
+
+/* ---------- Стек: карточки ---------- */
+
+.stack-card {
+  background: var(--card-on-light);
+  border-radius: var(--radius-card);
+  padding: 26px 28px;
+  margin: 0 auto 22px;
+  max-width: 880px;
+}
+
+.stack-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #f2f2f4;
+  margin-bottom: 14px;
+}
+
+.stack-items {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 28px;
+}
+
+.stack-items li {
+  font-size: 15px;
+  color: #9a9aa1;
+}
+
+/* ---------- Проекты ---------- */
+
+.section-projects { padding-top: 24px; }
+
+.project-card {
+  background: var(--card-on-light);
+  color: #fff;
+  border-radius: 26px;
+  padding: clamp(28px, 5vw, 52px);
+  max-width: 840px;
+  margin: 0 auto;
+}
+
+.project-card h3 {
+  font-size: clamp(24px, 3.6vw, 30px);
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.project-subtitle {
+  font-size: clamp(15px, 2.2vw, 18px);
+  font-weight: 500;
+  color: #e8e8ea;
+  margin-bottom: 24px;
+}
+
+.project-card p {
+  color: var(--text-on-dark);
+  font-size: 16.5px;
+  line-height: 1.65;
+  margin-bottom: 20px;
+}
+
+.project-meta {
+  margin: 26px 0 30px;
+}
+
+.meta-row {
+  display: flex;
+  gap: 18px;
+  align-items: baseline;
+  padding: 7px 0;
+}
+
+.meta-row dt {
+  flex: 0 0 165px;
+  color: var(--blue);
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.meta-row dd {
+  color: var(--text-on-dark);
+  font-size: 15.5px;
+  line-height: 1.55;
+}
+
+.project-note {
+  margin-top: 26px;
+  margin-bottom: 0 !important;
+}
+
+.project-note em {
+  color: var(--text-on-dark-dim);
+}
+
+/* ---------- Образование: таймлайн ---------- */
+
+.timeline {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.timeline-item {
+  position: relative;
+  border-left: 2px solid rgba(47, 125, 246, 0.45);
+  padding: 2px 0 8px 30px;
+  margin-bottom: 52px;
+}
+
+.timeline-item:last-child { margin-bottom: 0; }
+
+.timeline-item::before {
+  content: "";
+  position: absolute;
+  left: -7px;
+  top: 8px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--blue);
+}
+
+.timeline-period {
+  color: var(--blue) !important;
+  font-size: 14px !important;
+  font-weight: 600;
+  text-align: left !important;
+  margin-bottom: 8px;
+}
+
+.timeline-item h3 {
+  font-size: clamp(19px, 3vw, 24px);
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.timeline-item p {
+  text-align: left !important;
+  font-size: 16.5px !important;
+}
+
+/* ---------- Что я ищу / Контакты ---------- */
+
+.section-seeking { padding-bottom: 40px; }
+
+.section-contact {
+  padding-top: 40px;
+  border-top: 1px solid #1c1c1f;
+}
+
+.section-contact p { text-align: center; }
+
+/* ---------- Footer ---------- */
+
+.footer {
+  background: #000;
+  color: #6d6d73;
+  text-align: center;
+  padding: 28px 0 36px;
+  font-size: 14px;
+}
+
+/* ---------- Адаптив ---------- */
+
+@media (max-width: 640px) {
+  .section { padding: 64px 0; }
+  .hero { padding: 72px 0 56px; }
+
+  .meta-row {
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .meta-row dt { flex-basis: auto; }
+
+  .stack-card { padding: 22px; }
+  .timeline-item { padding-left: 24px; }
+}
